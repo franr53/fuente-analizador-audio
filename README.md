@@ -21,4 +21,6 @@ Con carga y una entrada entre 4,6 y 5,5 V, las tres salidas quedaron dentro de s
 
 [Notas y resultados de las mediciones](docs/mediciones.md) · [Tabla del ensayo de 100 nF en CSV](data/ensayo-100nf.csv)
 
-Las imágenes corresponden a la versión documentada en el informe final. El repositorio contiene una síntesis de la fuente y material seleccionado para el portafolio, no el informe grupal completo. Los archivos editables de KiCad se incorporarán cuando se confirme qué revisión coincide con la placa ensayada.
+Las imágenes corresponden a la versión documentada en el informe final. El repositorio contiene una síntesis de la fuente y material seleccionado para el portafolio, no el informe grupal completo. Incluye el [layout editable de la PCB](hardware/fuente.kicad_pcb) de la revisión documentada, para abrir en KiCad 10. No incluye un proyecto KiCad completo ni un esquema editable que no se haya contrastado con esa revisión.
+
+[Capturas de osciloscopio en CSV](data/capturas/) · [Correspondencia de las capturas](data/capturas/README.md)
